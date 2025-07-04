@@ -1,1 +1,1 @@
-Please Navigate to either [Contribution](https://github.com/Crazyafk/DaccadusDotCom/wiki/Contribution) or Tech Docs.
+Please Navigate to either [Contribution](https://github.com/Crazyafk/DaccadusDotCom/wiki/Contribution) or [Tech Docs](https://github.com/Crazyafk/DaccadusDotCom/wiki/Tech-Docs).
