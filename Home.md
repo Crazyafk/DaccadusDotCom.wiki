@@ -1,1 +1,1 @@
-Welcome to the DaccadusDotCom wiki!
+Please Navigate to either [Contribution](https://github.com/Crazyafk/DaccadusDotCom/wiki/Contribution) or Tech Docs.
