@@ -11,3 +11,11 @@ If you have not already, follow [this guide](https://docs.github.com/en/get-star
     - Packages: Open an administrator command line in the repo directory and run the following:
     <pre>npm install @types/node<br>npm install ts-loader<br>npm install typescript<br>npm install webpack<br>npm install webpack-cli</pre>
 
+# Step 3: Code Away!
+Some Notes:
+* Source code is typescript, in the /src/ directory. Do not try to modify the javascript directly.
+* On that note, the typescript will need to be transpiled into javascript before your changes affect the html. To do this, open an administrator command line in the repo's root directory and use `npx webpack`. This handles both transpilation and bundling.
+* Remember, [The Docs](https://github.com/Crazyafk/DaccadusDotCom/wiki/Tech-Docs) Are your friend.
+* To test a web page with the Live Server Extension as listed above, right click on or in a html file and selecting 'open with live server'.
+* Try to make well commented, maintainable code in line with what exists in the repository.
+* Be descriptive but concise in git commit messages and in your pull request descriptions. This will improve the likelihood of your changes being accepted.
