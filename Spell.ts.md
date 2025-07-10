@@ -18,7 +18,7 @@ duration: string</pre>
         lists: SpellList[], castingtime: string, components: SpellComponent[],
         concentration: Concentration, range: string, duration: string, componentdesc: string)`
 
-Standard Constructor, Using all attributes. also see [fromFormData](https://github.com/Crazyafk/DaccadusDotCom/wiki/Spell.ts/_edit#fromformdata).
+Standard Constructor, Using all attributes. also see [fromFormData](https://github.com/Crazyafk/DaccadusDotCom/wiki/Spell.ts/#fromformdata).
 
 Usage:
 `var spell = new Spell(level, name, schools, description, lists, castingtime, components,
