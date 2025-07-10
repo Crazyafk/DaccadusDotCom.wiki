@@ -9,7 +9,7 @@ Built javascript code is stored here. This is not to be modified directly. Inste
 # /src/
 Typescript source code is stored here. Most of the rest of the documentation, if not all, will focus on this directory.
 ## /src/page/
-Scripts intended for use only by a single HTML page are stored here. These scripts are often small, and manage their assigned page using more complex functionality implemented by files in the outside of /page/.
+Scripts intended for use only by a single HTML page are stored here. These scripts are often small, and manage their assigned page using more complex functionality implemented by files outside of /page/.
 # root
 At the root of the repository are a few files. These include:
 * README.md. This is the frontpage of the repository shown below the code.
