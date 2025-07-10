@@ -1,1 +1,1 @@
-Currently Empty
+Navigate Tech Docs using the sidebar, or start with [The Repository Structure](https://github.com/Crazyafk/DaccadusDotCom/wiki/Repository-Structure).
