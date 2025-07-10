@@ -5,7 +5,7 @@
 level: number<br>
 name: string<br>
 schools: SpellSchool[]<br>
-description: string<br>        //Can Contain HTML tags e.g. <table>
+description: string        //Can Contain HTML tags<br>
 lists: SpellList[]<br>
 castingtime: string<br>
 components: SpellComponent[]<br>
