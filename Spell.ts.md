@@ -28,7 +28,7 @@ Usage:
 ### fromFormData()
 `static fromFormData(data: FormData): Spell`
 
-FormData -> Spell Conversion Function.
+FormData -> Spell Conversion Function. The form must have necessary elements, such as in [The Official Form](https://github.com/Crazyafk/DaccadusDotCom/blob/production/data/add/newspell.html) to be converted into a spell.
 
 Usage: `var spell = Spell.fromFormData(data)`
 ### readAll()
