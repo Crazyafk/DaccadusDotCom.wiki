@@ -8,6 +8,14 @@ Find the Root URL for the current environment. Returns URL, ending with '/'.
 Throws `Error` if none of the possible roots defined within the function match the current URL.
 
 Usage: `dir = getRootURL() + 'data/spells/'`
+## addHeader
+`async function addHeader(document: Document)`
+
+Gets header from `header.html` and adds it to id #addheader div in the given document. 
+
+Bootstrap 5 is required to be imported in `<head>` for the header to appear properly. 
+
+Additionally, for any Element with class `replace-root-url`, `root` is replaced with the [root url](https://github.com/Crazyafk/DaccadusDotCom/wiki/Common.ts/_edit#getrooturl) in the `href`. This results in consistent navigation in both deployment and dev environments.
 ## addFormListener
 `function addFormListener(document: Document, callback: CallableFunction)`
 
