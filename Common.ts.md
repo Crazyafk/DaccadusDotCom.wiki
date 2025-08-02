@@ -1,5 +1,13 @@
-`formhandler.ts` contains common functions used for forms on the site.
+`common.ts` contains common functions used all over the site.
 # Methods
+## getRootURL
+`function getRootURL(): String`
+
+Find the Root URL for the current environment. Returns URL, ending with '/'. 
+
+Throws `Error` if none of the possible roots defined within the function match the current URL.
+
+Usage: `dir = getRootURL() + 'data/spells/'`
 ## addFormListener
 `function addFormListener(document: Document, callback: CallableFunction)`
 
