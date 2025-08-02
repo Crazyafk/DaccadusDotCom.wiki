@@ -16,6 +16,7 @@ Scripts intended for use only by a single HTML page are stored here. These scrip
 At the root of the repository are a few files. These include:
 * README.md. This is the frontpage of the repository shown below the code.
 * index.html. This is the homepage of the website.
+* header.html. This is the website's header, that can be copied to different pages using [addHeader()](https://github.com/Crazyafk/DaccadusDotCom/wiki/Common.ts#addheader)
 ## config files
 Most of these files are to configure various elements of the project. Documentation for them is listed below:
 * [.gitignore](https://git-scm.com/docs/gitignore)
