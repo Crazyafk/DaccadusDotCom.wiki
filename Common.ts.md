@@ -11,7 +11,7 @@ Usage: `dir = getRootURL() + 'data/spells/'`
 ## addHeader
 `async function addHeader(document: Document)`
 
-Gets header from `header.html` and adds it to id #addheader div in the given document. 
+Gets header from `header.html` and adds it to id `#addheader` div in the given document. 
 
 Bootstrap 5 is required to be imported in `<head>` for the header to appear properly. 
 
