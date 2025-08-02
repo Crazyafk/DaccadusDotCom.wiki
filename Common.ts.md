@@ -16,6 +16,8 @@ Gets header from `header.html` and adds it to id `#addheader` div in the given d
 Bootstrap 5 is required to be imported in `<head>` for the header to appear properly. 
 
 Additionally, for any Element with class `replace-root-url`, `root` is replaced with the [root url](https://github.com/Crazyafk/DaccadusDotCom/wiki/Common.ts/_edit#getrooturl) in the `href`. This results in consistent navigation in both deployment and dev environments.
+
+Usage: `addHeader(document)`
 ## addFormListener
 `function addFormListener(document: Document, callback: CallableFunction)`
 
