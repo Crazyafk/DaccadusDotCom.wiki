@@ -18,6 +18,12 @@ Bootstrap 5 is required to be imported in `<head>` for the header to appear prop
 Additionally, for any Element with class `replace-root-url`, `root` is replaced with the [root url](https://github.com/Crazyafk/DaccadusDotCom/wiki/Common.ts/_edit#getrooturl) in the `href`. This results in consistent navigation in both deployment and dev environments.
 
 Usage: `addHeader(document)`
+## listToString
+`function listToString(list: string[]): String`
+
+Takes a list of strings, turns them into a string seperated by ", ".
+
+Usage: `componenttext = listToString(this.components as string[])`
 ## addFormListener
 `function addFormListener(document: Document, callback: CallableFunction)`
 
