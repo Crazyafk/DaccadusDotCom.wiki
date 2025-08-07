@@ -47,7 +47,7 @@ Usage: `spell.display(HTMLDivElement = document.getElementById("display") as HTM
 ### listEntry()
 `public listEntry(document: Document, table: HTMLElement) : HTMLTableRowElement`
 
-Append and return a <tr> element to the table given, containing the spell's (abridged) details.
+Append and return a `<tr>` element to the table given, containing the spell's (abridged) details.
 
 Usage: `spell.listEntry(document, spelllist.querySelector("tbody"))`
 # Enums
