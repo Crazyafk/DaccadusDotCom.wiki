@@ -44,6 +44,12 @@ Usage: `var all_spells = await Spell.readAll()`
 Insert a spell's details into the #display div given. the div must have certain child elements for this to work. see `spells.html`'s #display div for more details.
 
 Usage: `spell.display(HTMLDivElement = document.getElementById("display") as HTMLDivElement)`
+### listEntry()
+`public listEntry(document: Document, table: HTMLElement) : HTMLTableRowElement`
+
+Append and return a <tr> element to the table given, containing the spell's (abridged) details.
+
+Usage: `spell.listEntry(document, spelllist.querySelector("tbody"))`
 # Enums
 Enums are listed below, followed by their possible states:
 * `SpellSchool`: `Abjuration, Arcanomancy, Astromancy, Conjuration, Chronurgy, Divination, 
